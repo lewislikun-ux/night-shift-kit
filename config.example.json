@@ -1,0 +1,16 @@
+{
+  "name": "Night Shift",
+  "currency": "$",
+  "provider": "your LLM plan",
+  "ceiling_per_night": 1.50,
+  "window": "20:30-07:00",
+  "gate": {
+    "month_pct": 85,
+    "week_pct": 80,
+    "five_hour_pct": 50
+  },
+  "usage_file": "usage.json",
+  "usage_cmd": null,
+  "on_missing_usage": "open",
+  "nights_dir": "nights"
+}
